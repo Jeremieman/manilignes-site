@@ -85,7 +85,10 @@ p { margin: 0; }
 /* À propos, artistes */
 .apropos { background: var(--papier-fonce); padding-block: 96px; }
 .deux-colonnes { display: flex; flex-wrap: wrap; gap: 40px 72px; }
-.deux-colonnes > h2 { flex: 1 1 280px; }
+.deux-colonnes > h2, .artistes-titre { flex: 1 1 280px; }
+.artistes-titre h2 { font-size: clamp(38px, 4.4vw, 52px); line-height: 1.05; }
+.encadres.trois { margin-top: 40px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.artistes-action { margin-top: 32px; }
 .deux-colonnes > div { flex: 2 1 520px; min-width: 0; font-size: 19px; color: var(--texte); }
 .deux-colonnes > div > p + p { margin-top: 18px; }
 .citation { font-family: var(--serif); font-size: 30px; line-height: 1.3; font-style: italic; color: var(--encre); margin-bottom: 22px; }
