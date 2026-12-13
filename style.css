@@ -78,7 +78,8 @@ p { margin: 0; }
 .carte:hover img, .carte:hover .pochette-texte { transform: translateY(-4px); }
 .carte h3 { margin: 18px 0 6px; font-size: 26px; font-weight: 600; line-height: 1.15; }
 .carte p { font-size: 15px; line-height: 1.5; color: var(--gris); }
-.carte .lien { display: inline-block; margin-top: 10px; }
+.carte { display: flex; flex-direction: column; }
+.carte .lien { display: inline-block; margin-top: auto; padding-top: 10px; }
 .pochette-texte { display: flex; align-items: flex-end; padding: 24px; background: var(--encre); color: var(--papier); font-family: var(--serif); font-size: 34px; line-height: 1.05; font-style: italic; }
 .pochette-texte.grande { width: 380px; height: 380px; max-width: 100%; font-size: 48px; flex: 0 1 380px; }
 
